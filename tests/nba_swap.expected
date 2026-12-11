@@ -1,0 +1,2 @@
+nba: a=2 b=1  blocking: c=2 d=2
+PASS nba_swap
